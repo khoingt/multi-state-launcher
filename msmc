@@ -1,0 +1,23 @@
+#!/bin/bash
+tmp_file="/tmp/script_count"
+delay=0.3
+
+# Increment count
+if [ ! -f $tmp_file ]; then echo 0 > $tmp_file; fi
+count=$(($(cat $tmp_file) + 1))
+echo $count > $tmp_file
+
+# Wait for potential subsequent launches
+sleep $delay
+
+# Only the first instance (after the delay) executes the action
+current_count=$(cat $tmp_file)
+if [ $count -eq $current_count ]; then
+    rm $tmp_file
+    case $current_count in
+        1) playerctl play-pause ;;
+        2) playerctl next ;;
+        3) playerctl previous ;;
+        *) playerctl play-pause ;;
+    esac
+fi
