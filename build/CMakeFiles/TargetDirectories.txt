@@ -1,0 +1,10 @@
+/home/khoi/Development/multi-state-launcher/build/CMakeFiles/msmc.dir
+/home/khoi/Development/multi-state-launcher/build/CMakeFiles/msmc_tests.dir
+/home/khoi/Development/multi-state-launcher/build/CMakeFiles/uninstall.dir
+/home/khoi/Development/multi-state-launcher/build/CMakeFiles/test.dir
+/home/khoi/Development/multi-state-launcher/build/CMakeFiles/edit_cache.dir
+/home/khoi/Development/multi-state-launcher/build/CMakeFiles/rebuild_cache.dir
+/home/khoi/Development/multi-state-launcher/build/CMakeFiles/list_install_components.dir
+/home/khoi/Development/multi-state-launcher/build/CMakeFiles/install.dir
+/home/khoi/Development/multi-state-launcher/build/CMakeFiles/install/local.dir
+/home/khoi/Development/multi-state-launcher/build/CMakeFiles/install/strip.dir

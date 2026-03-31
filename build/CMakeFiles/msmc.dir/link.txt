@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/msmc.dir/link.d CMakeFiles/msmc.dir/src/main.cpp.o CMakeFiles/msmc.dir/src/state_manager.cpp.o CMakeFiles/msmc.dir/src/media_controller.cpp.o -o msmc-0.1.0
