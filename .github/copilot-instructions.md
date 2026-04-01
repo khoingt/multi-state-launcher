@@ -22,7 +22,7 @@ The script uses a file-based counter (`/tmp/script_count`) to track rapid invoca
 ## Development Guidelines
 
 ### Before Making Changes
-- **Read** [README.md](../../README.md) for the complete technical explanation
+- **Read** [README.md](../README.md) for the complete technical explanation
 - **Test** changes with rapid sequential invocations to verify debouncing behavior
 - **Consider** the 0.3-second window when adjusting timing
 
@@ -66,5 +66,5 @@ watch cat /tmp/script_count
 - Timeout recovery mechanism for edge cases
 
 ## Quick Links
-- [README.md](../../README.md) — Full technical documentation
-- [msl script](../../msl) — Source code
+- [README.md](../README.md) — Full technical documentation
+- [msl script](../msl) — Source code
