@@ -1,0 +1,12 @@
+# Multi-State Launcher - Media Player Example
+# Copy to ~/.config/msl/config and adjust actions as needed
+
+MSL_DELAY="0.3"
+MSL_STATE_FILE="/tmp/msl_count"
+
+# Media player controls using playerctl
+MSL_ACTIONS=(
+    "playerctl play-pause"
+    "playerctl next"
+    "playerctl previous"
+)

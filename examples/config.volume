@@ -1,0 +1,11 @@
+# Multi-State Launcher - System Control Example
+# Controls for volume, brightness, and system functions
+
+MSL_DELAY="0.3"
+MSL_STATE_FILE="/tmp/msl_count"
+
+MSL_ACTIONS=(
+    "wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%+"
+    "wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-"
+    "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
+)

@@ -1,0 +1,19 @@
+# Multi-State Launcher Configuration
+# Copy this file to ~/.config/msl/config and customize for your use case
+
+# Debounce delay in seconds (time window for counting rapid invocations)
+MSL_DELAY="0.3"
+
+# State file location (tracks invocation count)
+MSL_STATE_FILE="/tmp/msl_count"
+
+# Define commands for each invocation count (1st, 2nd, 3rd, etc.)
+# Example: media player controls
+MSL_ACTIONS=(
+    "echo 'Action 1: Edit actions in ~/.config/msl/config'"
+    "echo 'Action 2: Replace with your commands'"
+    "echo 'Action 3: Commands are executed in order'"
+)
+
+# Optional: Define a fallback action for counts beyond the number of defined actions
+# MSL_DEFAULT_ACTION="echo 'Count exceeded defined actions'"

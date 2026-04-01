@@ -1,0 +1,11 @@
+# Multi-State Launcher - Brightness Example
+
+MSL_DELAY="0.3"
+MSL_STATE_FILE="/tmp/msl_count"
+
+# Both monitor and keyboard brightness controls
+declare -a MSL_ACTIONS=(
+    "brightnessctl set +5%"
+    "brightnessctl set 5%-"
+    "brightnessctl set 100%"
+)
