@@ -1,7 +1,7 @@
 #!/bin/bash
 # Comprehensive test of msl debouncing
 
-cd /home/khoi/Development/multi-state-launcher
+cd "$(dirname "$0")"
 
 test_single_click() {
     echo "Test 1: Single click (should execute action 1)"

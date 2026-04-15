@@ -8,7 +8,9 @@ msl_executor_run() {
         return 2
     fi
     
-    eval "$action_cmd" 2>/dev/null
+    # Use bash -c instead of eval to execute in a subshell without
+    # interpreting metacharacters in the parent shell context
+    bash -c "$action_cmd" 2>/dev/null
     local exit_code=$?
     
     if [ $exit_code -ne 0 ]; then

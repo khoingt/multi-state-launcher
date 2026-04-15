@@ -3,8 +3,15 @@
 msl_counter_init() {
     local state_file="$1"
     
+    # Reject symlinks to prevent symlink attacks in /tmp
+    if [ -L "$state_file" ]; then
+        echo "Error: State file is a symlink (possible attack): $state_file" >&2
+        return 1
+    fi
+    
     if [ ! -f "$state_file" ]; then
-        echo "0" > "$state_file" 2>/dev/null || {
+        # Create with restrictive permissions (owner-only read/write)
+        (umask 077 && echo "0" > "$state_file") 2>/dev/null || {
             echo "Error: Cannot create state file: $state_file" >&2
             return 1
         }
@@ -26,6 +33,13 @@ msl_counter_read() {
 
 msl_counter_increment() {
     local state_file="$1"
+    
+    # Reject symlinks to prevent symlink attacks in /tmp
+    if [ -L "$state_file" ]; then
+        echo "Error: State file is a symlink (possible attack): $state_file" >&2
+        return 1
+    fi
+    
     local current=$(msl_counter_read "$state_file")
     local next=$((current + 1))
     
